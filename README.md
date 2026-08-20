@@ -1,3 +1,25 @@
+# setup-app-practice
+
+## 概要
+- COACHTECH 教材 Tutorial 9-1「環境構築ハンズオン」で作成した成果物
+- Laravel Sail と Docker を使い、Tutorial 9〜10 のハンズオンで使う開発環境を構築
+
+## 使用技術
+- PHP 
+- Laravel 
+- Laravel Sail（Docker Compose）
+- MySQL, phpMyAdmin
+
+## 学んだこと
+- Laravel Projectの始め方
+- このファイルはどうやら中身を置き換えてもいいらしい
+- 
+
+## 動作確認
+- http://localhost にアクセス→Laravel
+- http://localhost:8080 にアクセス→MySQL
+
+
 <p align="center"><a href="https://laravel.com" target="_blank"><img src="https://raw.githubusercontent.com/laravel/art/master/logo-lockup/5%20SVG/2%20CMYK/1%20Full%20Color/laravel-logolockup-cmyk-red.svg" width="400" alt="Laravel Logo"></a></p>
 
 <p align="center">
